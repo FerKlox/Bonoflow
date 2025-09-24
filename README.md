@@ -35,7 +35,6 @@ Bonoflow is a project developed for the efficient management and administration 
 
    ```bash
    cd Backend
-   # Assuming Maven is used
    mvn install
    ```
 
@@ -53,25 +52,6 @@ Bonoflow is a project developed for the efficient management and administration 
    mvn spring-boot:run
    # The backend will be available on http://localhost:8080 by default
    ```
-
-## Usage
-
-Access the application through the web interface or connect your systems using the included RESTful API.
-
-## Contributing
-
-Contributions are welcome! To contribute, please follow these steps:
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/new-feature`).
-3. Make your changes and commit them (`git commit -am 'Add new feature'`).
-4. Push to the branch (`git push origin feature/new-feature`).
-5. Open a Pull Request.
-
-## License
-
-This project is licensed under the MIT License. See the `LICENSE` file for more information.
-
 ## Author
 
 Developed by [FerKlox](https://github.com/FerKlox).
