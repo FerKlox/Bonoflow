@@ -13,8 +13,8 @@ Bonoflow is a project developed for the efficient management and administration 
 - **Main Language:** TypeScript (Frontend), Java (Backend)
 - **Frontend Framework:** Angular (CLI v20+)
 - **Backend Framework:** Spring Boot (Java)
-- **Database:** JPA (commonly used with PostgreSQL or MySQL, check your configuration)
-- **Other services:** Firebase (for storage and authentication)
+- **Database:** JPA 
+- **Other services:** Firebase (for storage)
 
 ## Installation
 
